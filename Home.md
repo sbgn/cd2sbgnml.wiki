@@ -9,6 +9,8 @@ Please be aware of the [limitations](Limitations) of the translator.
 You will find below some pages dedicated to showcasing the translator capabilities and its limitations on different maps. Some comments and details on the graphical aspects of the translation are also provided.
 
 From CellDesigner to SBGN:
+ - [ACSN map collection](https://acsn.curie.fr/ACSN2/downloads.html)
+ - [RECON Human Metabolic network]()(last update: 29/01/2019)
  - [CellDesigner reference sheet](https://github.com/sbgn/cd2sbgnml/wiki/Example:-CellDesigner-Reference-Sheet)
 
 From SBGN to CellDesigner:
