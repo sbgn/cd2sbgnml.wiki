@@ -10,7 +10,7 @@ You will find below some pages dedicated to showcasing the translator capabiliti
 
 From CellDesigner to SBGN:
  - [ACSN map collection](https://acsn.curie.fr/ACSN2/downloads.html)
- - [RECON Human Metabolic network](https://github.com/sbgn/cd2sbgnml/samples/RECON.zip)(last update: 29/01/2019)
+ - [RECON Human Metabolic network](https://github.com/sbgn/cd2sbgnml/blob/master/samples/RECON.zip) (last update: 29/01/2019)
  - [CellDesigner reference sheet](https://github.com/sbgn/cd2sbgnml/wiki/Example:-CellDesigner-Reference-Sheet)
 
 From SBGN to CellDesigner:
