@@ -10,8 +10,8 @@ You will find below some pages dedicated to showcasing the translator capabiliti
 
 From CellDesigner to SBGN:
  - [ACSN map collection](https://acsn.curie.fr/ACSN2/downloads.html)
- - [RECON3D](https://github.com/sbgn/cd2sbgnml/samples/Recon3D.sbgn)(last update: 29/01/2019)
- - [RECON Map](https://github.com/sbgn/cd2sbgnml/samples/ReconMap.sbgn)(last update: 29/01/2019)
+ - [RECON3D](https://github.com/sbgn/cd2sbgnml/samples/Recon3D_01.sbgn)(last update: 29/01/2019)
+ - [RECON Map](https://github.com/sbgn/cd2sbgnml/samples/ReconMap2_01.sbgn)(last update: 29/01/2019)
  - [CellDesigner reference sheet](https://github.com/sbgn/cd2sbgnml/wiki/Example:-CellDesigner-Reference-Sheet)
 
 From SBGN to CellDesigner:
