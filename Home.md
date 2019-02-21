@@ -12,7 +12,6 @@ From CellDesigner to SBGN:
  - [CellDesigner reference sheet](https://github.com/sbgn/cd2sbgnml/wiki/Example:-CellDesigner-Reference-Sheet)
 
 From SBGN to CellDesigner:
- - SBGN PD example sheet
  - [Neuronal muscle signaling](https://github.com/sbgn/cd2sbgnml/wiki/Example:-Neuronal-Muscle-Signaling) sample from Newt
 
 ## More useful links
